@@ -1,0 +1,7 @@
+wastage_reason,transaction_count,total_wastage_qty,total_waste_cost
+Expired,2630,50257,8013280.11
+Quality Rejection,414,17353,2038334.26
+Temperature Breach,417,6905,1865161.66
+Damaged in Transit,379,5066,1335430.97
+Poor Handling,423,4646,1102728.19
+Overstock,407,13327,1084961.7

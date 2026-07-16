@@ -1,0 +1,32 @@
+product_name,category,total_wastage_qty,wastage_rank
+Bun Pack,Bakery,5378,1
+Muffin,Bakery,5338,2
+Brown Bread,Bakery,3863,3
+Croissant,Bakery,2237,4
+White Bread,Bakery,759,5
+Orange Juice 1L,Beverages,6608,1
+Iced Tea Bottle,Beverages,3835,2
+Mineral Water,Beverages,3330,3
+Soft Drink Can,Beverages,1252,4
+Milk 1L,Dairy,3419,1
+Butter 500g,Dairy,3213,2
+Cheddar Cheese,Dairy,2592,3
+Paneer 200g,Dairy,1826,4
+Yogurt Cup,Dairy,402,5
+Frozen Fries,Frozen,4877,1
+Frozen Nuggets,Frozen,4369,2
+Ice Cream Tub,Frozen,3627,3
+Frozen Peas,Frozen,3577,4
+Chicken Sausage,Meat,6824,1
+Minced Beef,Meat,4153,2
+Chicken Breast,Meat,3017,3
+Mutton Curry Cut,Meat,999,4
+Tomato,Produce,5527,1
+Spinach,Produce,3118,2
+Apple,Produce,1723,3
+Banana,Produce,671,4
+Onion,Produce,594,5
+Salmon Fillet,Seafood,4851,1
+Pomfret Fish,Seafood,2702,2
+Tuna Steak,Seafood,2015,3
+Prawns,Seafood,858,4

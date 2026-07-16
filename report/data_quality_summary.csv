@@ -1,0 +1,13 @@
+metric,value
+Original Rows,5225
+Original Columns,32
+Missing Values Before Handling,4455
+Duplicate Rows Removed,0
+Critical Missing Rows Removed,0
+Invalid Manufacture Expiry,0
+Invalid Transaction Expiry,484
+Inventory Balance Mismatches,3454
+Revenue Formula Mismatches,205
+Waste Cost Formula Mismatches,228
+Rows Flagged For Review,4289
+Cleaned Rows,4670
